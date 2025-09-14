@@ -22,7 +22,7 @@ int main(void) {
     // Control count
     if (count < 1 || count > 5) {
         printf("Invalid number. You must enter between 1 and 5 grades.\n");
-        return 1;  // Exit
+        return 1;
     }
 
     // Loop to collect each grade
@@ -34,9 +34,9 @@ int main(void) {
 
     double avg = sum / count;
 
-    // buffer temizle (çünkü scanf býrakýyor)
-    int c;
 
+    int c;
+    while ((c = getchar()) != '\n' && c != EOF);
 
     char note[100];
     printf("Would you like to add a report card grade ? ");
@@ -52,6 +52,9 @@ int main(void) {
     printf("Letter grade: %s\n", gradeFunction(avg));
 
     printf("\nYour note: %s\n", note);
+
+
+    printf("Happy Holiday! :) ");
 
     return 0;
 }
