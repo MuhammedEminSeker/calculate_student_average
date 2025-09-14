@@ -36,7 +36,7 @@ int main(void) {
 
     // buffer temizle (çünkü scanf býrakýyor)
     int c;
-    while ((c = getchar()) != '\n' && c != EOF);
+
 
     char note[100];
     printf("Would you like to add a report card grade ? ");
